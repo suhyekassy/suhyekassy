@@ -2,14 +2,13 @@
 
 # Suhye Kassy Park
 
-**I’m a data science graduate student exploring how AI can help detect financial crime.**
+**I’m a master’s student at Pusan National University’s Graduate School of Data Science.**
 
-When a bank flags an account, which transfers should an investigator review first? I study how machine learning can help answer that question in anti-money laundering investigations.
+I work in [TSI Lab](https://tsi-yoontae.github.io/) with my advisor, Professor Yoontae Hwang. I study which transfers investigators should review first when an account is flagged for possible money laundering.
 
 <sub>RESEARCH INTERESTS</sub>
 
-AI in Finance &nbsp; · &nbsp; Fraud Detection Systems (FDS) &nbsp; · &nbsp; Anti-Money Laundering (AML)<br>
-Transaction Ranking &nbsp; · &nbsp; Machine Learning
+AI in Finance &nbsp; · &nbsp; Anti-Money Laundering (AML) &nbsp; · &nbsp; Fraud Detection Systems (FDS)
 
 **[Explore my portfolio ↗](https://suhyekassy.github.io/)**
 
