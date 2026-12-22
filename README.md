@@ -1,12 +1,17 @@
-<a href="https://suhyekassy.github.io/"><img align="right" width="150" src="https://suhyekassy.github.io/cat.png" alt="A cat following a star"></a>
+<sub>PORTFOLIO &nbsp; / &nbsp; VOL. 01 &nbsp; · &nbsp; DATA SCIENCE FIELD NOTES &nbsp; / &nbsp; 2026</sub>
 
-<sub>PORTFOLIO &nbsp; / &nbsp; VOL. 01 &nbsp; ✳ &nbsp; DATA SCIENCE FIELD NOTES</sub>
+# Suhye Kassy Park
 
-# Suhye
+**I’m a data science graduate student exploring how AI can help detect financial crime.**
 
-I study how machine learning can help investigators decide which transactions to review first in money laundering cases.
+When a bank flags an account, which transfers should an investigator review first? I study how machine learning can help answer that question in anti-money laundering investigations.
 
-**[View my portfolio ↗](https://suhyekassy.github.io/)**
+<sub>RESEARCH INTERESTS</sub>
+
+AI in Finance &nbsp; · &nbsp; Fraud Detection Systems (FDS) &nbsp; · &nbsp; Anti-Money Laundering (AML)<br>
+Transaction Ranking &nbsp; · &nbsp; Machine Learning
+
+**[Explore my portfolio ↗](https://suhyekassy.github.io/)**
 
 ## Selected Projects
 
