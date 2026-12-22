@@ -22,9 +22,9 @@ Fraud Detection Systems (FDS)
 <a href="https://suhyekassy.github.io/#metro"><img src="./metro.jpg" alt="A metro train passes the Busan skyline and Gwangan Bridge at sunset."></a>
 <br><sub>02 &nbsp; / &nbsp; TEAM</sub>
 <h3><a href="https://suhyekassy.github.io/#metro">Busan Metro ↗</a></h3>
-<p>Forecasting hourly boardings at each Busan Metro station.</p>
+<p>Can past ridership and event schedules predict tomorrow’s crowds?</p>
 <p><strong>Highest project score in the Machine Learning course</strong></p>
-<a href="https://github.com/suhyekassy/busan-metro-forecasting">View code</a>
+<a href="https://github.com/suhyekassy/busan-metro-forecasting">Code and experiments</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://suhyekassy.github.io/#care"><img src="./care.jpg" alt="A highlighted passage in a medical journal."></a>

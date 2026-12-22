@@ -4,15 +4,17 @@
 
 <img alt="A metro train passes the Busan skyline and Gwangan Bridge at sunset." src="./metro.jpg" width="520">
 
-## How many people will board at each station tomorrow?
+## Forecasting hourly boardings on Busan Metro
 
-Our team used XGBoost to predict hourly boardings from past ridership, holidays, weather and local events. We compared each forecast with the average for the same station, weekday and hour over the previous four weeks.
+Our team tested whether XGBoost could beat a simple forecast for each station and hour. For a Friday at 8 a.m., the baseline averages the previous four Fridays at 8 a.m.
 
-On a year of test data, the mean absolute error fell from 39.80 to 26.50 passengers per station per hour. We used observed weather for the forecast day. The model still underestimated crowds after baseball games and concerts.
+Across 981,120 station hours, the model cut mean absolute error by 33.4%. Past ridership made the biggest difference. We used observed weather for the forecast day, so real forecasts may be less accurate.
+
+On days with a home game scheduled, Sajik Station averaged 1,612 boardings from 9 to 10 p.m. The model predicted 1,188. It caught the evening surge but missed 424 riders on average.
 
 **Highest project score in the Machine Learning course**
 
-[View code on GitHub](https://github.com/suhyekassy/busan-metro-forecasting)
+[Code and experiments on GitHub](https://github.com/suhyekassy/busan-metro-forecasting)
 
 ---
 
