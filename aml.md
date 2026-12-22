@@ -2,16 +2,16 @@
 
 # AML Research
 
-<img alt="A magnifying glass follows a gold trail of transfers through a blue network." src="./aml.jpg" width="520">
+<img alt="A magnifying glass follows a trail of transfers through a network." src="./aml.jpg" width="520">
 
-## Which transfers should an investigator look at first?
+## Which transfers should an investigator review first?
 
-An account can generate hundreds of transfers. A flag on that account still leaves an investigator with the task of finding the transactions that matter.
+When an account is flagged for possible money laundering, investigators may have hundreds of transfers to review.
 
-My research looks at how to rank individual transfers for anti-money laundering (AML) investigations. I focus on what an investigator can find in the first few transactions they review.
+I study how to rank those transfers and measure how many relevant ones an investigator can find by reviewing just the first few.
 
-**Transaction ranking · Machine learning**
+
 
 ---
 
-[Back to profile](https://github.com/suhyekassy) &nbsp; · &nbsp; [Next project → Busan Metro](./metro.md)
+[Back to profile](https://github.com/suhyekassy) &nbsp; / &nbsp; [Next project → Busan Metro](./metro.md)
